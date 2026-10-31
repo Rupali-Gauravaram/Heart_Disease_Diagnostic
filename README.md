@@ -67,6 +67,8 @@ Both methods agree on the average, so the result is stable. What Monte Carlo cro
 
 I later trained the same dataset with **Azure Machine Learning Automated ML**, which searched dozens of scaler + algorithm combinations and deployed the best one as a real-time endpoint. Its best model (XGBoost) reached a weighted AUC of **0.906**, about 0.015 above this model, which is well inside the fold-to-fold spread above (±0.03 to ±0.05). In practice the two are tied, and this model keeps two advantages for screening: higher recall and coefficients a clinician can read.
 
+The deployed AutoML version, with its endpoint and screenshots, is in [azure-automl-heart-disease](https://github.com/Rupali-Gauravaram/azure-automl-heart-disease).
+
 ---
 
 ## Interpretation
