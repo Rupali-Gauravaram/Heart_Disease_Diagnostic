@@ -74,7 +74,6 @@ Using Logistic Regression instead of a tree ensemble or a neural network keeps t
 - **Where the data comes from.** The data was collected at four clinical sites (Cleveland, Hungary, Switzerland, Long Beach VA), and the Cleveland subset is the most commonly used. The results may not carry over to populations with different demographics, diets, or other conditions.
 - **The target.** The yes/no target combines several forms of coronary disease. Using the original five-level severity scale would keep more clinical detail, but with fewer examples per class.
 - **Decision threshold.** The model uses the default 0.5 threshold. In a real screening tool, the threshold should be set from the actual cost of a missed case compared with a false alarm, which needs information this dataset does not have.
-- **No external validation.** Cross-validation was done within one dataset. The model has not been tested on a separate group of patients.
 
 ---
 
